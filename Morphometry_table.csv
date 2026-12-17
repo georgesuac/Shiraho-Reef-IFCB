@@ -1,0 +1,72 @@
+﻿category,taxon_name,n particles 2022,n particles 2023,ESD median (µm),Biovolume median (µm3),Biovolume min-max,Biovolume mean (ESD CV%),Particle carbon median (pg C particle-1)
+Cyanobacteria,Oscillatoriaceae,65,66,9.67,139.9,1.3–111954.7,3201.1 (97.7%),17.76
+Diatoms,Bacillariophyceae (pennates),105,1254,8.95,173.5,2.2–101806.8,1203.5 (72.2%),18.86
+Diatoms,Bacillariaceae,1740,4035,6.48,77.4,2.5–8060.5,151.5 (40.7%),9.8
+Diatoms,Bacillariophyceae (centrales),26,74,16,1613.3,5.7–689642.3,12011.9 (70.5%),115.04
+Diatoms,Bacillariophyceae (small centric),58,166,7.88,190.4,63.0–1529.6,287.9 (25.1%),20.33
+Diatoms,Biddulphia sp.,0,1,45.33,39604.7,39604.7–39604.7,39604.7 (NA),1542.29
+Diatoms,Cerataulina sp.,104,328,13.81,551.4,6.9–43162.6,1243.0 (43.5%),48.16
+Diatoms,Chaetoceros cf. socialis,9922,15302,5.57,48.3,2.6–1804.8,64.9 (27.7%),6.68
+Diatoms,Cylindrotheca cf. closterium 1,402,4915,5.37,42,2.4–1398.8,60.9 (32.8%),5.96
+Diatoms,Cylindrotheca cf. closterium 2,302,3248,9.5,195.1,2.8–63511.8,492.7 (48.3%),20.74
+Diatoms,Diploneis sp.,57,176,12.64,611.7,3.5–80831.5,1971.8 (59.4%),52.39
+Diatoms,Ephemera sp.,195,823,8.43,170.7,4.4–20484.8,429.0 (45.0%),18.61
+Diatoms,Grammatophora sp.,220,1061,6.13,70.8,3.9–1792.3,116.5 (36.1%),9.12
+Diatoms,Helicotheca sp.,0,1,73.9,80867.6,80867.6–80867.6,80867.6 (NA),2751.68
+Diatoms,Leptocylindrus sp.,4104,5145,5.06,32.6,2.2–1025.2,47.6 (30.8%),4.86
+Diatoms,Licmophora sp.,327,603,12.11,520.3,6.2–16741.1,948.3 (41.0%),45.95
+Diatoms,Navicula sp.,112,721,8.87,197.1,3.0–38499.0,722.3 (62.2%),20.91
+Diatoms,Pleurosigma sp.,15,91,22.24,1807.7,38.9–54180.3,4787.9 (43.5%),126.16
+Diatoms,Rhizosolenia sp.,3,9,13.03,553,19.9–10503.4,1480.5 (60.6%),48.27
+Diatoms,Skeletonema cf. costatum,68,104,5.93,85.5,4.7–2876.3,155.0 (40.5%),10.62
+Diatoms,Striatella sp.,17,73,13.04,665.9,8.7–10211.1,1474.1 (50.8%),56.05
+Dinoflagellates,Akashiwo cf. sanguinea,13,36,24.73,7004.1,1828.2–97792.6,11944.7 (32.2%),1071.91
+Dinoflagellates,Alexandrium sp. 1,483,597,19.76,3337.1,37.9–24638.1,4160.1 (25.4%),584.05
+Dinoflagellates,Alexandrium sp. 2,6,14,39.42,29420.6,14112.7–81044.2,34726.3 (14.3%),3472.45
+Dinoflagellates,Blixaea cf. quinquecornis,263,298,16.16,1408.9,9.9–19689.4,2288.2 (32.3%),288.24
+Dinoflagellates,Gambierdiscus sp.,29,61,22.23,5740.2,510.9–43532.1,7861.2 (32.9%),910.65
+Dinoflagellates,Gonyaulax sp.,41,109,20.75,4079.4,370.9–55461.7,5140.2 (29.3%),688.49
+Dinoflagellates,Gymnodinium sp. 1,47,336,23.68,5878.7,310.2–430074.8,10422.3 (35.1%),928.66
+Dinoflagellates,Gyrodinium sp.,0,5,23.96,5823.5,1747.7–16858.7,6601.3 (29.5%),921.5
+Dinoflagellates,Heterocapsa cf.  rotundata,2,19,12.83,928,206.6–4668.4,1142.9 (25.5%),204.75
+Dinoflagellates,Heterocapsa cf. lanceolata,72,198,12.29,713.3,79.5–8468.9,990.5 (26.2%),165.07
+Dinoflagellates,Heterocapsa cf. triquetra,197,719,13.93,1228.7,78.8–6234.6,1351.1 (20.7%),257.67
+Dinoflagellates,Heterocapsa sp.,8433,4852,8.43,214.8,4.8–4934.3,300.2 (25.2%),61.77
+Dinoflagellates,Karlodinium sp.,146,664,11.87,779,57.4–5366.1,970.5 (24.3%),177.41
+Dinoflagellates,Ostreopsidaceae sp.,119,16,24.1,6050.2,178.0–138943.5,15053.4 (42.3%),950.78
+Dinoflagellates,Prorocentrum cf. concavum,6,0,30.49,13098.1,7490.7–21345.1,13216.1 (11.3%),1787.83
+Dinoflagellates,Prorocentrum cf. lima,86,340,23.19,4894,106.9–30819.0,5357.2 (24.0%),799.19
+Dinoflagellates,Prorocentrum cf. minimum,525,747,17.55,2425.4,25.2–49780.6,3381.6 (33.7%),449.73
+Dinoflagellates,Prorocentrum sp.,229,279,9.11,272.3,3.7–2058.2,364.3 (24.3%),75
+Dinoflagellates,Protoperidinium cf. ovatum,2,3,27.75,10867.8,2285.7–47201.5,15280.2 (40.1%),1536.08
+Dinoflagellates,Protoperidinium cf. steinii,307,68,19.72,3463.1,71.1–13906.6,3740.2 (21.8%),602.05
+Dinoflagellates,Protoperidinium spp. (bipes/brevipes/pallidum),288,175,15.03,1453.9,22.9–27980.6,2384.4 (34.4%),295.75
+Dinoflagellates,Tripos cf. furca,1,2,44.13,19064.5,1733.6–87257.6,36018.6 (61.1%),2433.98
+Ciliates,Euplotes sp.,3,12,37.16,22240.7,2975.7–38134.7,18964.1 (25.5%),4225.74
+Ciliates,Strobilidium sp. 3,17,112,19.73,2293.8,63.6–29198.5,4178.5 (39.1%),435.82
+Ciliates,Strombidium sp. 1,46,524,49.7,50983.1,2772.6–450294.2,56889.2 (20.7%),9686.78
+Ciliates,Strombidium sp. 2,3,19,22.96,4960,1511.8–148410.5,15470.0 (45.4%),942.4
+Ciliates,Tiarina sp.,2,2,34.69,8301.8,2210.3–15329.1,8535.8 (24.3%),1577.35
+Ciliates,Tintinnina,10,28,46.3,32534.4,1311.1–211802.9,50787.1 (42.8%),6181.53
+Other nanoplankton,Cryptomonas sp.,1609,4794,5.12,53.9,3.0–756.6,60.5 (18.7%),9.13
+Other nanoplankton,Haptophyta (unidentified 1),693,865,8.49,185.7,3.9–13404.5,468.6 (44.8%),29.17
+Other nanoplankton,Haptophyta (unidentified 2),289,354,14.08,1271.1,51.1–16707.5,1834.0 (26.6%),177.53
+Other nanoplankton,Heterosigma cf. akashiwo,598,478,9.76,411.8,15.6–5935.5,602.8 (26.7%),61.61
+Other nanoplankton,Rhabdosphaera sp.,1822,643,7.8,130.5,5.9–6853.3,233.3 (33.3%),20.95
+Other nanoplankton,Small_phyto_other,32613,48190,5.16,55.1,2.5–4385.2,95.6 (33.2%),9.33
+Other nanoplankton,Small-nano-phytoplankton,12463,8759,5.73,69.4,2.5–1233.5,88.3 (23.1%),11.57
+Aggregate,Dinophyceae (cluster),3580,7152,19.61,2108.6,12.1–1037929.6,7725.0 (59.1%),168.68
+Aggregate,Phaeocystis sp. (colonies),9249,14036,11.68,440.1,11.7–80674.1,1128.7 (46.3%),35.21
+Aggregate,Small_phyto_cluster,16730,31289,10.41,311.9,2.6–630624.3,1723.4 (68.5%),24.95
+Detritus,Blixaea_quinquecornis_empty,251,436,12.72,617.9,3.2–27876.6,1413.1 (47.7%),49.44
+Detritus,Dead filamentous cyanobacteria,299,432,14.78,682.9,3.1–283899.2,3198.6 (69.7%),54.63
+Detritus,Detritu clear,3581,9240,18.69,1892,2.3–380133.2,4221.9 (47.2%),151.36
+Detritus,Detritus,16633,13130,14.66,928.8,12.3–611827.7,4365.1 (60.3%),74.31
+Detritus,Detritus small,50117,39360,6.16,69.2,2.3–8864.9,169.2 (44.3%),5.54
+Detritus,Dinoflagellate_empty,498,1984,21.9,4370.1,2.8–150827.1,5958.5 (32.8%),349.61
+Detritus,Elongated_empty,180,662,9.63,273.7,1.4–220864.9,3809.5 (97.4%),21.9
+Detritus,Fecal_pellet,1410,2224,28.69,5795.7,137.0–318488.7,11172.2 (38.9%),463.66
+Detritus,Gambierdiscus_empty,124,172,11.04,366.2,3.5–64470.3,2946.2 (72.0%),29.3
+Detritus,Prorocentrum_lima_empty,67,272,25.53,7099.1,5.8–1038705.1,10124.3 (42.2%),567.93
+Detritus,Tintinnina_empty,17,62,14.41,983.7,10.2–292733.2,25242.0 (91.5%),78.7
+Unknown,Unknown,11401,13523,7.95,147.5,2.4–942578.3,1256.6 (75.2%),11.8
